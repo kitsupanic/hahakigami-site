@@ -22,8 +22,8 @@ pnpm preview
 
 Served at `https://hahakigami.com` as static assets; `wrangler.jsonc` holds the Worker name, the `build` folder and the custom domain.
 
-- From Cloudflare (Workers Builds, connected to this repository): build command `pnpm build`, deploy command `pnpm exec wrangler deploy`.
-- By hand: `pnpm build && pnpm exec wrangler deploy`.
+- Every push to `main` deploys through Cloudflare Workers Builds (Worker `hahakigami`, connected to this repository): build command `pnpm build`, deploy command `pnpm exec wrangler deploy`. Pull requests get a preview build.
+- By hand, if a build has to be redone: `pnpm build && pnpm exec wrangler deploy`.
 
 `wrangler` is pinned in `devDependencies`, so every deploy uses the same version.
 
