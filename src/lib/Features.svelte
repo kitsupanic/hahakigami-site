@@ -1,18 +1,30 @@
 <script lang="ts">
   // One screenshot per feature; the feature cells below are the carousel's tabs.
-  // shortcut: slides 2–4 are copies of slide 1 until real captures land at the same paths.
-  const ALT =
-    'Hahakigami in its Guardian theme: a saved scan shown as a treemap of folders and file types, with a file-types table beside it.';
   const SLIDES = [
-    { title: 'Honest sizes', text: 'Clones of the same APFS blocks are counted once.', src: '/app-1.webp', alt: ALT },
+    {
+      title: 'Honest sizes',
+      text: 'Clones of the same APFS blocks are counted once.',
+      src: '/app-1.webp',
+      alt: 'Hahakigami showing Macintosh HD as a sunburst of System, Users and Applications, beside a size-sorted folder list.'
+    },
     {
       title: 'Three views',
       text: 'Size-sorted tree, treemap and sunburst, with breadcrumbs and back/forward.',
       src: '/app-2.webp',
-      alt: ALT
+      alt: 'Hahakigami showing Macintosh HD as a treemap, with System, Users and Applications as the largest blocks.'
     },
-    { title: 'Saved scans', text: 'Keep a scan and browse it later without rescanning.', src: '/app-3.webp', alt: ALT },
-    { title: 'Quick Look & Finder', text: 'Inspect any file, copy its path, reveal it in Finder.', src: '/app-4.webp', alt: ALT }
+    {
+      title: 'File types',
+      text: 'See which kinds of files take the space, across the whole scan or one folder.',
+      src: '/app-3.webp',
+      alt: 'Hahakigami showing a treemap coloured by file type, beside a table of file types sorted by size.'
+    },
+    {
+      title: 'Nothing leaves your Mac',
+      text: 'Scans read file metadata only, never file contents.',
+      src: '/app-4.webp',
+      alt: 'Hahakigami’s start screen: “See what’s using your space.”, with a button to scan Macintosh HD.'
+    }
   ];
 
   let track: HTMLDivElement;
